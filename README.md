@@ -1,4 +1,3 @@
-# Topazfox
 name: Build TOPAZER AI APK
 on:
   workflow_dispatch:
@@ -64,7 +63,7 @@ jobs:
               implementation 'androidx.webkit:webkit:1.11.0'
               implementation 'androidx.activity:activity-ktx:1.9.1'
               implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.19.2'
-              implementation 'dev.ffmpegkit-maintained:ffmpeg:6.0.3'
+              implementation 'dev.ffmpegkit-maintained:ffmpeg:6.0.1'
           }
           TZEOF3
           mkdir -p app/src/main
@@ -602,4 +601,3 @@ jobs:
         with:
           name: TOPAZER-AI-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-
